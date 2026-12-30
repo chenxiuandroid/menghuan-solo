@@ -1,0 +1,369 @@
+{
+  "project": "长安幻梦 · 单人五开回合制 RPG",
+  "artDirectionBrief": "art/art-direction-brief.md",
+  "assets": [
+    {
+      "id": "battle_bg_changan",
+      "path": "public/assets/bg/battle_bg_changan.png",
+      "role": "battle_background",
+      "size": "1280x720",
+      "alpha": false,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator)", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "hero_jianxia",
+      "path": "public/assets/sprites/hero_jianxia.png",
+      "role": "hero_datang",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "hero_longtai",
+      "path": "public/assets/sprites/hero_longtai.png",
+      "role": "hero_longgong",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "hero_fangcun",
+      "path": "public/assets/sprites/hero_fangcun.png",
+      "role": "hero_fangcun",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "hero_huasheng",
+      "path": "public/assets/sprites/hero_huasheng.png",
+      "role": "hero_huasheng",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "hero_mowang",
+      "path": "public/assets/sprites/hero_mowang.png",
+      "role": "hero_mowang",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_dahai",
+      "path": "public/assets/sprites/pet_dahai.png",
+      "role": "pet_sea_turtle",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py magenta matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_vampy",
+      "path": "public/assets/sprites/pet_vampy.png",
+      "role": "pet_vampire",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_huayao",
+      "path": "public/assets/sprites/pet_huayao.png",
+      "role": "pet_ink_maiden",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_tongzi",
+      "path": "public/assets/sprites/pet_tongzi.png",
+      "role": "pet_lotus_child",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_paopao",
+      "path": "public/assets/sprites/pet_paopao.png",
+      "role": "pet_mythic_bubble",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_boss_guiwang",
+      "path": "public/assets/sprites/pet_boss_guiwang.png",
+      "role": "pet_ghost_general",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "map_changan",
+      "path": "public/assets/bg/map_changan.png",
+      "role": "world_map_town",
+      "size": "1280x720",
+      "alpha": false,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator)", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "map_donghai",
+      "path": "public/assets/bg/map_donghai.png",
+      "role": "world_map_wild",
+      "size": "1280x720",
+      "alpha": false,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator)", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "battle_bg_ghost",
+      "path": "public/assets/bg/battle_bg_ghost.png",
+      "role": "battle_background_ghost",
+      "size": "1280x720",
+      "alpha": false,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator)", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "npc_zhongkui",
+      "path": "public/assets/sprites/npc_zhongkui.png",
+      "role": "npc_quest_master",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "npc_blacksmith",
+      "path": "public/assets/sprites/npc_blacksmith.png",
+      "role": "npc_blacksmith",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "npc_fairy",
+      "path": "public/assets/sprites/npc_fairy.png",
+      "role": "npc_alchemy_fairy",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "map_dayanta",
+      "path": "public/assets/bg/map_dayanta.png",
+      "role": "world_map_pagoda",
+      "size": "1280x720",
+      "alpha": false,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator)", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "map_difu",
+      "path": "public/assets/bg/map_difu.png",
+      "role": "world_map_underworld",
+      "size": "1280x720",
+      "alpha": false,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator)", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_fenghuang",
+      "path": "public/assets/sprites/pet_fenghuang.png",
+      "role": "pet_fire_phoenix",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_longgui",
+      "path": "public/assets/sprites/pet_longgui.png",
+      "role": "pet_dragon_turtle",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "battle_bg_biwu",
+      "path": "public/assets/bg/battle_bg_biwu.png",
+      "role": "battle_background_tournament",
+      "size": "1280x720",
+      "alpha": false,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator)", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_qilin",
+      "path": "public/assets/sprites/pet_qilin.png",
+      "role": "pet_mythic_qilin",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_leiniaoren",
+      "path": "public/assets/sprites/pet_leiniaoren.png",
+      "role": "pet_thunder_bird",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_jiguanniao",
+      "path": "public/assets/sprites/pet_jiguanniao.png",
+      "role": "pet_clockwork_bird",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_sunwukong",
+      "path": "public/assets/sprites/pet_sunwukong.png",
+      "role": "pet_mythic_monkey_king",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_jiuweihu",
+      "path": "public/assets/sprites/pet_jiuweihu.png",
+      "role": "pet_mythic_nine_tail_fox",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "map_tiangong",
+      "path": "public/assets/bg/map_tiangong.png",
+      "role": "world_map_tiangong_celestial_palace",
+      "size": "1280x720",
+      "pivot": [0, 0],
+      "alpha": false,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py bg crop", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "npc_taibai",
+      "path": "public/assets/sprites/npc_taibai.png",
+      "role": "npc_taibai_jinxing",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_diting",
+      "path": "public/assets/sprites/pet_diting.png",
+      "role": "pet_mythic_diting",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_chiguo",
+      "path": "public/assets/sprites/pet_chiguo.png",
+      "role": "pet_guardian_chiguo",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "map_longgong",
+      "path": "public/assets/bg/map_longgong.png",
+      "role": "world_map_east_sea_dragon_palace",
+      "size": "1280x720",
+      "pivot": [0, 0],
+      "alpha": false,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py bg crop", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "npc_longwang",
+      "path": "public/assets/sprites/npc_longwang.png",
+      "role": "npc_east_sea_dragon_king",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "npc_ghostmerchant",
+      "path": "public/assets/sprites/npc_ghostmerchant.png",
+      "role": "npc_ghost_market_merchant",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "pet_baize",
+      "path": "public/assets/sprites/pet_baize.png",
+      "role": "pet_mythic_baize_sage",
+      "size": "256x256",
+      "pivot": [0.5, 0.9],
+      "alpha": true,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py chroma matte", "license": "Original project asset" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "map_huaguoshan",
+      "path": "public/assets/bg/map_huaguoshan.png",
+      "role": "world_map_huaguoshan_waterfall",
+      "size": "1280x720",
+      "pivot": [0, 0],
+      "alpha": false,
+      "source": { "kind": "ai_generated", "tool": "Nano Banana (image-generator) + normalize_assets.py bg crop", "license": "Original project asset" },
+      "technical_checks_passed": true
+    }
+  ]
+}
